@@ -12,7 +12,7 @@
   <header>
     <nav class="navbar">
       <a class="logo" href="#home">Simranjit.</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -21,10 +21,11 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <div class="scroll-progress" aria-hidden="true" hidden></div>
   </header>
 
   <main>
-    <section class="hero" id="home">
+    <section class="hero" id="home" tabindex="-1">
       <div class="hero-text">
         <p class="small-heading">HELLO, WELCOME TO MY PORTFOLIO</p>
         <h1>Hi, I'm <span>Simranjit Singh Bhatti</span></h1>
@@ -32,13 +33,13 @@
         <p class="intro">I'm a first-year student who is interested in programming and technology. I'm learning new things, practising my coding skills and trying to build projects as I go.</p>
         <a class="btn" href="#projects">View My Projects</a>
       </div>
-      <div class="hero-box">
+      <div class="hero-box" data-glow>
         <div class="initials">SSB</div>
         <p>LEARN · PRACTISE · IMPROVE</p>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section" id="about" tabindex="-1">
       <h2 class="section-title">About Me</h2>
       <div class="about-card">
         <p>My name is Simranjit Singh Bhatti. I am currently pursuing B.Tech in Computer Science and Artificial Intelligence.</p>
@@ -47,7 +48,7 @@
       </div>
     </section>
 
-    <section class="section light-section" id="skills">
+    <section class="section light-section" id="skills" tabindex="-1">
       <h2 class="section-title">My Skills</h2>
       <p class="section-subtitle">These are some technologies I have started learning and practising.</p>
       <div class="skills">
@@ -59,27 +60,61 @@
       <p class="note">I'm still learning these skills, and I will keep updating this section as I improve.</p>
     </section>
 
-    <section class="section" id="projects">
-      <h2 class="section-title">My Projects</h2>
-      <p class="section-subtitle">Some of the work I have done while learning web development.</p>
+    <section class="section" id="projects" tabindex="-1">
+      <div class="projects-heading">
+        <div>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">Web apps, team projects and coursework from my GitHub.</p>
+        </div>
+        <a class="projects-link" href="https://github.com/SimranjitSinghBhatti?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+      </div>
       <div class="projects">
-        <article class="project-card">
-          <div class="project-number">PROJECT 01</div>
-          <h3>Exam Seating Arrangement Generator</h3>
-          <p>This is a web development project idea to make exam seating arrangements easier to organise. I used HTML and CSS to work on the page structure and design.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <article class="project-card project-feature" data-glow>
+          <h3>Desi Kalakaar</h3>
+          <p>A local marketplace concept that connects skilled workers with nearby customers. It brings together worker profiles, one-time password login, QR codes and nearby job listings.</p>
+          <ul class="tags" aria-label="Project features"><li>Worker profiles</li><li>OTP login</li><li>QR codes</li><li>Local jobs</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/desikalakaar" aria-label="View on GitHub · Desi Kalakaar">View on GitHub <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="project-card">
-          <div class="project-number">PROJECT 02</div>
-          <h3>Personal Portfolio Website</h3>
-          <p>This website is my personal portfolio. I made it to introduce myself, mention the skills I'm learning and show some of my projects.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <article class="project-card" data-glow>
+          <h3>ExamSeat</h3>
+          <p>Generates printable, colour-coded seating plans across exam halls and can try to seat students from the same department apart.</p>
+          <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/WEB-DEV-FINAL-PROJECT" aria-label="View on GitHub · ExamSeat">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card" data-glow>
+          <h3>Medico AI</h3>
+          <p>A medicine reminder web app with English and Hindi voice reminders, a schedule and reminder history, and optional caregiver messaging.</p>
+          <ul class="tags" aria-label="Technologies"><li>HTML</li><li>Web Speech API</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/MEDICO" aria-label="View on GitHub · Medico AI">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card" data-glow>
+          <h3>Tripzy</h3>
+          <p>An Indian tourism prototype for exploring destinations, browsing sample stays and local guides, and building a personalised itinerary.</p>
+          <ul class="tags" aria-label="Project details"><li>JavaScript</li><li>Fork</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/Tripzy" aria-label="View on GitHub · Tripzy">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card" data-glow>
+          <h3>Student Profile</h3>
+          <p>A team project with separate HTML pages for a student profile and skills.</p>
+          <ul class="tags" aria-label="Project details"><li>HTML</li><li>Team project</li><li>Fork</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/student-profile-team--4-" aria-label="View on GitHub · Student Profile">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card" data-glow>
+          <h3>Web Development Lab</h3>
+          <p>Coursework and practice exercises organised into three web development lab modules.</p>
+          <ul class="tags" aria-label="Project details"><li>HTML</li><li>Coursework</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/web-dev-lab" aria-label="View on GitHub · Web Development Lab">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card" data-glow>
+          <h3>Personal Portfolio</h3>
+          <p>This site introduces me, highlights the skills I’m practising and collects my projects in one place.</p>
+          <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="projects-link" href="https://github.com/SimranjitSinghBhatti/Portfolio" aria-label="View on GitHub · Personal Portfolio">View on GitHub <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <p class="note">I will add more projects here as I complete them.</p>
     </section>
 
-    <section class="section contact-section" id="contact">
+    <section class="section contact-section" id="contact" tabindex="-1">
       <h2 class="section-title">Contact Me</h2>
       <p>If you want to connect or discuss technology and projects, feel free to reach out.</p>
       <div class="contact-details">
